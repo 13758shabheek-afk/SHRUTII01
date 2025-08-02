@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', cursive;
+  background: #ffe6f0;
+  color: #4b004f;
+  overflow-x: hidden;
+}
+.entrance {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to bottom right, #ffd6e8, #ffeaf5);
+}
+.intro-text {
+  font-size: 1.6em;
+  margin-bottom: 20px;
+  animation: fadeIn 2s ease-in-out;
+}
+.start-button {
+  background: #ff99cc;
+  color: white;
+  padding: 15px 30px;
+  text-decoration: none;
+  border-radius: 30px;
+  font-size: 1.2em;
+  box-shadow: 0 4px 20px rgba(255, 153, 204, 0.6);
+  transition: transform 0.3s ease;
+}
+.start-button:hover {
+  transform: scale(1.05);
+}
+.wish-page {
+  text-align: center;
+  padding: 30px;
+  background: linear-gradient(to bottom right, #fff0f5, #ffe6f0);
+}
+.message-box {
+  background: white;
+  padding: 25px;
+  border-radius: 25px;
+  box-shadow: 0 8px 30px rgba(255, 192, 203, 0.5);
+  margin-bottom: 40px;
+  max-width: 600px;
+  margin: auto;
+}
+.carousel {
+  display: flex;
+  overflow-x: scroll;
+  gap: 15px;
+  scroll-snap-type: x mandatory;
+  padding: 10px;
+}
+.slide {
+  min-width: 300px;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  scroll-snap-align: center;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(255, 182, 193, 0.4);
+  transition: transform 0.3s ease;
+}
+.slide:hover {
+  transform: scale(1.05);
+}
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
